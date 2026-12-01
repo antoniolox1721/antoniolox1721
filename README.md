@@ -1,4 +1,4 @@
-<a href="https://web.tecnico.ulisboa.pt/antoniopedroalves/"><img src="terminal.svg" width="100%" alt="António Alves, MSc student in networks and systems. I write software that connects machines."></a>
+<a href="https://antoniokart.antoniokart.workers.dev/"><img src="terminal.svg" width="100%" alt="Play AntonioKart, a browser kart racing game by António Alves."></a>
 
 ```console
 $ neofetch
@@ -16,8 +16,8 @@ shell    the website has one, try "help"
 <table>
 <tr>
 <td width="33%" valign="top">
-<img src="antoniokart-home.webp" alt="AntonioKart: the start screen, with a puppy driving a kart">
-<h3>AntonioKart</h3>
+<a href="https://antoniokart.antoniokart.workers.dev/"><img src="antoniokart-home.webp" alt="Play AntonioKart"></a>
+<h3><a href="https://antoniokart.antoniokart.workers.dev/">AntonioKart</a></h3>
 Kart racing in the browser for 1 to 8 players. I built the room lobby, the phone controllers and the networking. TypeScript, WebAssembly and Cloudflare Workers. Private repository.
 </td>
 <td width="33%" valign="top">
