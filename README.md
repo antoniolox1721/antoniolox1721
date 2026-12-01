@@ -16,9 +16,9 @@ shell    the website has one, try "help"
 <table>
 <tr>
 <td width="33%" valign="top">
-<img src="antoniokart.webp" alt="AntonioKart: a race on a desert track">
+<img src="antoniokart-home.webp" alt="AntonioKart: the start screen, with a puppy driving a kart">
 <h3>AntonioKart</h3>
-A 3D kart party game: your computer is the screen and your phone is the steering wheel. TypeScript, Three.js and Cloudflare Workers. Private repository.
+Kart racing in the browser for 1 to 8 players. I built the room lobby, the phone controllers and the networking. TypeScript, WebAssembly and Cloudflare Workers. Private repository.
 </td>
 <td width="33%" valign="top">
 <a href="https://antoniolox1721.github.io/reach/"><img src="reach-dark.webp" alt="reach: the screen where you create your dashboard"></a>
