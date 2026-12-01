@@ -1,15 +1,27 @@
-<a href="https://web.tecnico.ulisboa.pt/antoniopedroalves/"><img src="banner.svg" width="100%" alt="António Alves. I write software that connects machines."></a>
+<a href="https://web.tecnico.ulisboa.pt/antoniopedroalves/"><img src="terminal.svg" width="100%" alt="António Alves, MSc student in networks and systems. I write software that connects machines."></a>
 
-I'm doing an MSc in Electrical and Computer Engineering at [Técnico Lisboa](https://tecnico.ulisboa.pt/), specialising in Networks and Communication Systems. I also look after IT systems at IST and at its students' association.
+```console
+$ neofetch
+school   Técnico Lisboa, MSc in Electrical and Computer Engineering
+focus    Networks and Communication Systems
+work     IT systems at IST and at its students' association
+code     C, C++, Python, Java, JavaScript, SQL
+shell    the website has one, try "help"
+```
 
 **[Website](https://web.tecnico.ulisboa.pt/antoniopedroalves/)** &nbsp; **[CV (Portuguese)](https://web.tecnico.ulisboa.pt/antoniopedroalves/cv_2026.pdf)**
 
-## Try these in your browser
+## ~/featured
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://antoniolox1721.github.io/reach/"><img src="reach.webp" alt="reach: the screen where you create your dashboard"></a>
+<img src="antoniokart.webp" alt="AntonioKart: a race on a desert track">
+<h3>AntonioKart</h3>
+A 3D kart party game: your computer is the screen and your phone is the steering wheel. TypeScript, Three.js and Cloudflare Workers. Private repository.
+</td>
+<td width="33%" valign="top">
+<a href="https://antoniolox1721.github.io/reach/"><img src="reach-dark.webp" alt="reach: the screen where you create your dashboard"></a>
 <h3><a href="https://github.com/antoniolox1721/reach">reach</a></h3>
 Control any machine from another: files, commands and saved scripts, end-to-end encrypted, with no VPN or port forwarding.
 </td>
@@ -18,15 +30,10 @@ Control any machine from another: files, commands and saved scripts, end-to-end 
 <h3><a href="https://github.com/antoniolox1721/gringo">Gringo</a></h3>
 An online memory card game for 2 to 4 players. Create a room, share the code and play.
 </td>
-<td width="33%" valign="top">
-<a href="https://antoniolox1721.github.io/acampamento-coura/"><img src="coura.webp" alt="Coura camping trip: the site's opening screen"></a>
-<h3><a href="https://github.com/antoniolox1721/acampamento-coura">Coura camping trip</a></h3>
-Everyone signs up for the trip and claims the shared gear they will bring. It replaced a spreadsheet.
-</td>
 </tr>
 </table>
 
-## More projects
+## ~/projects
 
 | Project | What it does | Built with |
 | --- | --- | --- |
